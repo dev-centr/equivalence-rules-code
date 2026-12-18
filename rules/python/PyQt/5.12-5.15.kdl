@@ -1,0 +1,7 @@
+repo "https://github.com/amdphreak/equivalence-rules-code"
+ruleset "PyQt 5.12 to 5.15" {
+    aliases "5.13" "5.14"
+    replace QtCore.QRegExp QtCore.QRegularExpression
+    note QRegExp "QRegExp is legacy; consider completing transition to QRegularExpression."
+    replace Qt.AA_EnableHighDpiScaling "None // Automated in PyQt 5.14+"
+}

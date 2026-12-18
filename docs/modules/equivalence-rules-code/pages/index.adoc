@@ -1,7 +1,7 @@
 = Code Rulesets Guide
 :navtitle: Code Rulesets Guide
 
-`equivalence-rules-code` is the core **Content Repository** for source code migrations. It hosts translation patterns written in lightweight Simple Declarative Language (SDL) files.
+`equivalence-rules-code` is the core **Content Repository** for source code migrations. It hosts translation patterns written in KDL (`.kdl`) files.
 
 == Directory Structure Rules
 
@@ -12,15 +12,15 @@ To allow the ≡quivalence ≡ngine to resolve bindings automatically, files mus
 rules/
 └── <language>/         <-- Lowercase programming language (e.g., python, cpp)
     └── <library>/       <-- Case-sensitive library or framework name (e.g., PyQt)
-        └── <from>-<to>.sdl <-- Transition boundaries (e.g., 5.15-6.0.sdl)
+        └── <from>-<to>.kdl <-- Transition boundaries (e.g., 5.15-6.0.kdl)
 ----
 
-== SDL Rule Syntax
+== KDL Rule Syntax
 
-Rules are written in SDL (`.sdl`) format. They declare replacements for imports, enumerations, classes, or patterns.
+Rules are written in KDL (`.kdl`) format. They declare replacements for imports, enumerations, classes, or patterns.
 
-.Example `rules/python/PyQt/5.15-6.0.sdl`
-[source,sdl]
+.Example `rules/python/PyQt/5.15-6.0.kdl`
+[source,kdl]
 ----
 rule "PyQt5-to-PyQt6-Enums" {
   replace "Qt.WindowShortcut" "Qt.ShortcutContext.WindowShortcut"
@@ -31,7 +31,7 @@ rule "PyQt5-to-PyQt6-Enums" {
 == Contribution Workflow
 
 1. Fork the rules repository.
-2. Create a new rules file matching your language, library, and version boundaries (e.g. `rules/python/PyQt/5.15-6.0.sdl`).
+2. Create a new rules file matching your language, library, and version boundaries (e.g. `rules/python/PyQt/5.15-6.0.kdl`).
 3. Formulate your adaptation replacements inside a `rule "rule-name" { ... }` block.
 4. Submit a Pull Request.
 

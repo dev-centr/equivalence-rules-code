@@ -72,7 +72,7 @@ Currently featuring comprehensive rules for **PyQt5 to PyQt6** migrations.
 rules/
 └── python/             <-- Language
     └── PyQt/           <-- Library/Binding
-        └── 5.15-6.0.sdl  <-- Version Migration Rule
+        └── 5.15-6.0.kdl  <-- Version Migration Rule
 ----
 
 link:#readme-top[back to top]
@@ -93,7 +93,7 @@ link:#readme-top[back to top]
 
 == Contributing
 
-New rules should be added to the appropriate `rules/<lang>/<library>/` subdirectory. Each rule file should be named according to the version jump (e.g., `1.0-2.0.sdl`).
+New rules should be added to the appropriate `rules/<lang>/<library>/` subdirectory. Each rule file should be named according to the version jump (e.g., `1.0-2.0.kdl`).
 
 link:#readme-top[back to top]
 
