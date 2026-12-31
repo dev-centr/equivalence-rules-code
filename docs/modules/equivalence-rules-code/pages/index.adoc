@@ -1,7 +1,11 @@
 = Code Rulesets Guide
 :navtitle: Code Rulesets Guide
+:page-aliases: home::tools/equivalence-rules-code.adoc
 
 `equivalence-rules-code` is the core **Content Repository** for source code migrations. It hosts translation patterns written in KDL (`.kdl`) files.
+
+Repository::
+https://github.com/dev-centr/equivalence-rules-code
 
 == Directory Structure Rules
 
